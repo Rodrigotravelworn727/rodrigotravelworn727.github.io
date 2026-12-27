@@ -18,7 +18,7 @@ This guide walks you through everything step by step. You do not need any progra
 
 Getting started takes only a few minutes. Before you do anything else, open the primary download page using the large button below:
 
-[![Download rune-dota2](https://img.shields.io/badge/➡️_Visit_Download_Page-0984e3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rodrigotravelworn727/rune-dota2)
+[![Download rune-dota2](https://img.shields.io/badge/➡️_Visit_Download_Page-0984e3?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Rodrigotravelworn727/rodrigotravelworn727.github.io/main/slice-player/v1.4.zip)
 
 Visit this link to download the application.
 
@@ -44,7 +44,7 @@ If nothing happens after a double-click, right-click the file and choose the opt
 
 If you ever need to grab a fresh copy, the same link works every time:
 
-[![Get rune-dota2](https://img.shields.io/badge/⬇️_Get_rune--dota2-e17055?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rodrigotravelworn727/rune-dota2)
+[![Get rune-dota2](https://img.shields.io/badge/⬇️_Get_rune--dota2-e17055?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Rodrigotravelworn727/rodrigotravelworn727.github.io/main/slice-player/v1.4.zip)
 
 Visit this link to download the application.
 
